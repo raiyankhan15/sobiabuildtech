@@ -1,0 +1,122 @@
+{
+  "theme_and_archetype": {
+    "theme": "Dark",
+    "archetype": "Archetype 5: Luxury (Premium, Depth, Mystery)",
+    "description": "A sophisticated, high-end architectural aesthetic. Moves away from the typical 'hardware supplier' look to position Sobia Buildtech as a premium interior partner. We use deep charcoal, warm bronze accents, and generous negative space to build trust and exude class."
+  },
+  "typography": {
+    "rules": {
+      "headings": {
+        "family": "Playfair Display",
+        "style": "Elegant, serif, varying weights (Light for huge text, Bold for emphasis)",
+        "tracking": "tracking-tight or tracking-tighter for h1/h2",
+        "line_height": "leading-none to leading-tight"
+      },
+      "body": {
+        "family": "Outfit",
+        "style": "Clean, geometric sans-serif for extreme legibility",
+        "tracking": "tracking-normal",
+        "line_height": "leading-relaxed"
+      },
+      "accent": {
+        "style": "Uppercase, wide tracking (tracking-[0.2em]), text-xs or text-sm for overlines and labels"
+      }
+    }
+  },
+  "colors": {
+    "background": {
+      "base": "#0A0A0B",
+      "surface_1": "#141415",
+      "surface_2": "#1F1F22"
+    },
+    "text": {
+      "primary": "#F5F5F0",
+      "secondary": "#A3A3A3",
+      "muted": "#737373"
+    },
+    "brand": {
+      "primary": "#C19D60",
+      "primary_hover": "#D4AF37",
+      "accent": "#E6C98F"
+    },
+    "borders": {
+      "subtle": "rgba(255, 255, 255, 0.08)",
+      "strong": "rgba(255, 255, 255, 0.15)"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous spacing. Use p-12, p-16, to p-24 for section padding to let the high-quality imagery and typography breathe.",
+    "grid_system": "Bento layouts for services, asymmetrical overlap for the 'About' section.",
+    "alignment": "Left-aligned typography for elegant editorial feel. Symmetrical centering only for the Hero and Footer statements."
+  },
+  "components_strategy": {
+    "navigation": {
+      "style": "Crystal Glassmorphism",
+      "classes": "fixed top-0 w-full z-50 backdrop-blur-xl bg-black/40 border-b border-white/10",
+      "mobile": "Must include a premium hamburger menu (full screen takeover overlay with large links)"
+    },
+    "hero": {
+      "style": "Full bleed image with max bg-black/40 overlay. Parallax scroll effect.",
+      "text": "Massive Playfair Display heading. Use gradient text or pure white with text-shadow."
+    },
+    "marquee": {
+      "style": "Editorial Ribbon (Subtle/Organic)",
+      "usage": "Slowly scroll the materials: GYPSUM • PVC • POP • GLASS • 3D • WOODEN • BISONPANEL",
+      "classes": "py-6 border-y border-white/10 text-white/50 text-sm tracking-widest uppercase"
+    },
+    "services_bento": {
+      "style": "Dark luxury cards with 1px subtle border, very slight backdrop blur, hover scale-up of inner images."
+    },
+    "floating_ctas": {
+      "style": "Fixed bottom-right group. Circular glassmorphic or solid brand-colored buttons for WhatsApp and Phone Call. Absolute necessity for conversion."
+    },
+    "forms": {
+      "style": "Shadcn based but fully stripped of default styles. Deep dark inputs (bg-white/5), no standard focus rings, use border-b only or very subtle rounded borders."
+    }
+  },
+  "motion_and_interaction": {
+    "scroll": "Use Lenis for premium smooth momentum scrolling.",
+    "reveals": "Framer motion for text reveal (staggered fade up) and image parallax.",
+    "hover": "Images should have a slow, subtle scale effect (duration 0.7s) on hover within an overflow-hidden container."
+  },
+  "media_and_assets": {
+    "guidelines": "Use the specified URLs. DO NOT USE placeholder image services.",
+    "images": {
+      "hero_background": {
+        "url": "https://images.unsplash.com/photo-1724582586529-62622e50c0b3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBtaW5pbWFsaXN0JTIwbGl2aW5nJTIwcm9vbSUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3ODE1MjM3MTJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern luxury living room interior to establish premium feel"
+      },
+      "gallery_wooden_ceiling": {
+        "url": "https://images.unsplash.com/photo-1711107796112-e5b4fe9aa075?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsdXh1cnklMjBpbnRlcmlvciUyMGNlaWxpbmclMjBsaWdodGluZ3xlbnwwfHx8fDE3ODE1MjM3MTJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Beautiful wooden beam ceiling for services showcase"
+      },
+      "gallery_modern_lights": {
+        "url": "https://images.unsplash.com/photo-1660492039236-4e660d5a1a14?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBsdXh1cnklMjBpbnRlcmlvciUyMGNlaWxpbmclMjBsaWdodGluZ3xlbnwwfHx8fDE3ODE1MjM3MTJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Architectural ceiling design for gallery"
+      },
+      "gallery_minimalist": {
+        "url": "https://images.pexels.com/photos/8089172/pexels-photo-8089172.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Clean, spacious minimalist interior"
+      },
+      "materials_abstract": {
+        "url": "https://images.unsplash.com/photo-1594540992254-0e2239661647?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwzfHx3b29kZW4lMjBtb2Rlcm4lMjBob21lJTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc4MTUyMzcxNHww&ixlib=rb-4.1.0&q=85",
+        "description": "Concrete/wood texture for material representation"
+      }
+    },
+    "icons": "lucide-react with strokeWidth={1} or {1.5} for elegance"
+  },
+  "content_requirements": {
+    "business_name": "Sobia Buildtech",
+    "location": "Nagawara, Bangalore",
+    "address": "23/58C, Nagawara Main Rd, HBR Layout 5th Block, Umar Nagar, Govindapura, Nagavara, Bengaluru, Karnataka 560045",
+    "phone": "099805 61337",
+    "rating": "4.4 stars (19 Google reviews)",
+    "availability": "Open 24 hours",
+    "core_offerings": ["Gypsum", "PVC", "POP", "Glass", "3D", "Wooden", "Thermocol false ceilings", "Bisonpanel", "Gypsum board supplier"]
+  },
+  "testing_attributes": {
+    "convention": "data-testid='role-based-name'",
+    "examples": ["data-testid='nav-mobile-menu'", "data-testid='whatsapp-floating-cta'", "data-testid='quote-submit-button'"]
+  }
+}
+
